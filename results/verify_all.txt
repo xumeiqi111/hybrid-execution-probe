@@ -1,0 +1,14 @@
+[PASS] Python 语法检查 — 12 个文件
+[PASS] 单元测试 — 11 项全部通过
+[PASS] 结果文件 probe_sample.json
+[PASS] 结果文件 ax_tree_sample.json
+[PASS] 结果文件 uia_sample.json
+[PASS] 结果文件 ab_probe_metrics.json
+[PASS] 结果文件 end_to_end_demo.json
+[PASS] 端到端闭环 7/7 动作
+[PASS] UIA 样例为 v1 快速发现
+[PASS] 单元测试输出一致
+[PASS] 密钥扫描（sk-*）
+[PASS] 个人信息扫描
+
+总计：28 个文件，全部通过

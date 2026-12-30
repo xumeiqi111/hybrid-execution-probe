@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "experiment": "5.2 observation-channel A/B/C/D",
+    "generated_at": "2026-12-29T22:22:46+08:00",
+    "browser_channel": "msedge",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "repeat": 5,
+    "browser_launch_ms": 347.0,
+    "token_estimation_note": "结构化文本按 JSON 字符数/3 估算；全屏截图按 512x512 分块 x 1000 token/块估算。两者均为粗略估算，仅用于相对比较，不代表真实模型 API 计数。",
+    "scope": "仅测观察层采集延迟与输入体积；不含模型决策、动作执行与真实准确率评测。"
+  },
+  "summary": {
+    "A_screenshot_full": {
+      "latency_ms_mean": 69.89,
+      "latency_ms_median": 30.46,
+      "est_tokens_coarse_mean": 6000,
+      "semantic_nodes_mean": null,
+      "json_chars_mean": null,
+      "payload_bytes_mean": 19907
+    },
+    "B_dom_semantic": {
+      "latency_ms_mean": 2.15,
+      "latency_ms_median": 1.72,
+      "est_tokens_coarse_mean": 389.7,
+      "semantic_nodes_mean": 7,
+      "json_chars_mean": 1169,
+      "payload_bytes_mean": null
+    },
+    "C_ax_tree_cdp": {
+      "latency_ms_mean": 2.28,
+      "latency_ms_median": 2.12,
+      "est_tokens_coarse_mean": 340.7,
+      "semantic_nodes_mean": 11,
+      "json_chars_mean": 1022,
+      "payload_bytes_mean": null
+    },
+    "D_dom_plus_ax": {
+      "latency_ms_mean": 0.0,
+      "latency_ms_median": 0.01,
+      "est_tokens_coarse_mean": 572.3,
+      "semantic_nodes_mean": 13,
+      "json_chars_mean": 1717,
+      "payload_bytes_mean": null
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "results": [
+        {
+          "channel": "A_screenshot_full",
+          "latency_ms": 228.06,
+          "payload_bytes": 19907,
+          "json_chars": null,
+          "semantic_nodes": null,
+          "est_tokens_coarse": 6000
+        },
+        {
+          "channel": "B_dom_semantic",
+          "latency_ms": 4.047,
+          "payload_bytes": null,
+          "json_chars": 1169,
+          "semantic_nodes": 7,
+          "est_tokens_coarse": 389.7
+        },
+        {
+          "channel": "C_ax_tree_cdp",
+          "latency_ms": 3.32,
+          "payload_bytes": null,
+          "json_chars": 1022,
+          "semantic_nodes": 11,
+          "est_tokens_coarse": 340.7
+        },
+        {
+          "channel": "D_dom_plus_ax",
+          "latency_ms": 0.005,
+          "payload_bytes": null,
+          "json_chars": 1717,
+          "semantic_nodes": 13,
+          "est_tokens_coarse": 572.3
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "results": [
+        {
+          "channel": "A_screenshot_full",
+          "latency_ms": 27.35,
+          "payload_bytes": 19907,
+          "json_chars": null,
+          "semantic_nodes": null,
+          "est_tokens_coarse": 6000
+        },
+        {
+          "channel": "B_dom_semantic",
+          "latency_ms": 1.742,
+          "payload_bytes": null,
+          "json_chars": 1169,
+          "semantic_nodes": 7,
+          "est_tokens_coarse": 389.7
+        },
+        {
+          "channel": "C_ax_tree_cdp",
+          "latency_ms": 2.121,
+          "payload_bytes": null,
+          "json_chars": 1022,
+          "semantic_nodes": 11,
+          "est_tokens_coarse": 340.7
+        },
+        {
+          "channel": "D_dom_plus_ax",
+          "latency_ms": 0.005,
+          "payload_bytes": null,
+          "json_chars": 1717,
+          "semantic_nodes": 13,
+          "est_tokens_coarse": 572.3
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "results": [
+        {
+          "channel": "A_screenshot_full",
+          "latency_ms": 30.457,
+          "payload_bytes": 19907,
+          "json_chars": null,
+          "semantic_nodes": null,
+          "est_tokens_coarse": 6000
+        },
+        {
+          "channel": "B_dom_semantic",
+          "latency_ms": 1.574,
+          "payload_bytes": null,
+          "json_chars": 1169,
+          "semantic_nodes": 7,
+          "est_tokens_coarse": 389.7
+        },
+        {
+          "channel": "C_ax_tree_cdp",
+          "latency_ms": 2.285,
+          "payload_bytes": null,
+          "json_chars": 1022,
+          "semantic_nodes": 11,
+          "est_tokens_coarse": 340.7
+        },
+        {
+          "channel": "D_dom_plus_ax",
+          "latency_ms": 0.006,
+          "payload_bytes": null,
+          "json_chars": 1717,
+          "semantic_nodes": 13,
+          "est_tokens_coarse": 572.3
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "results": [
+        {
+          "channel": "A_screenshot_full",
+          "latency_ms": 30.394,
+          "payload_bytes": 19907,
+          "json_chars": null,
+          "semantic_nodes": null,
+          "est_tokens_coarse": 6000
+        },
+        {
+          "channel": "B_dom_semantic",
+          "latency_ms": 1.669,
+          "payload_bytes": null,
+          "json_chars": 1169,
+          "semantic_nodes": 7,
+          "est_tokens_coarse": 389.7
+        },
+        {
+          "channel": "C_ax_tree_cdp",
+          "latency_ms": 1.884,
+          "payload_bytes": null,
+          "json_chars": 1022,
+          "semantic_nodes": 11,
+          "est_tokens_coarse": 340.7
+        },
+        {
+          "channel": "D_dom_plus_ax",
+          "latency_ms": 0.004,
+          "payload_bytes": null,
+          "json_chars": 1717,
+          "semantic_nodes": 13,
+          "est_tokens_coarse": 572.3
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "results": [
+        {
+          "channel": "A_screenshot_full",
+          "latency_ms": 33.187,
+          "payload_bytes": 19907,
+          "json_chars": null,
+          "semantic_nodes": null,
+          "est_tokens_coarse": 6000
+        },
+        {
+          "channel": "B_dom_semantic",
+          "latency_ms": 1.721,
+          "payload_bytes": null,
+          "json_chars": 1169,
+          "semantic_nodes": 7,
+          "est_tokens_coarse": 389.7
+        },
+        {
+          "channel": "C_ax_tree_cdp",
+          "latency_ms": 1.803,
+          "payload_bytes": null,
+          "json_chars": 1022,
+          "semantic_nodes": 11,
+          "est_tokens_coarse": 340.7
+        },
+        {
+          "channel": "D_dom_plus_ax",
+          "latency_ms": 0.004,
+          "payload_bytes": null,
+          "json_chars": 1717,
+          "semantic_nodes": 13,
+          "est_tokens_coarse": 572.3
+        }
+      ]
+    }
+  ]
+}

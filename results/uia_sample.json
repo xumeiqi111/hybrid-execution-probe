@@ -1,0 +1,677 @@
+{
+  "meta": {
+    "extractor": "uia-win-v1",
+    "window_discovery": "win32-enum+control-from-handle",
+    "elapsed_ms": 143.7,
+    "visited_nodes": 61,
+    "compact_semantic_nodes": 46,
+    "privacy_filtered_count": 0,
+    "json_chars": 4920,
+    "est_tokens_coarse": 1640.0,
+    "max_nodes": 300,
+    "max_depth": 12,
+    "note": "est_tokens_coarse 为粗略估算，仅用于 A/B 相对比较；默认不记录窗口标题以保护隐私"
+  },
+  "elements": [
+    {
+      "role": "window",
+      "name": "无标题 - Notepad",
+      "bbox": [
+        114,
+        114,
+        1916,
+        1044
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "document",
+      "name": "文本编辑器",
+      "bbox": [
+        123,
+        226,
+        1898,
+        875
+      ],
+      "state": {
+        "enabled": true,
+        "focused": true
+      }
+    },
+    {
+      "role": "button",
+      "name": "最小化",
+      "bbox": [
+        1810,
+        115,
+        71,
+        44
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "最大化",
+      "bbox": [
+        1881,
+        115,
+        70,
+        44
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "关闭",
+      "bbox": [
+        1951,
+        115,
+        71,
+        44
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "标题",
+      "bbox": [
+        826,
+        176,
+        83,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "列表",
+      "bbox": [
+        909,
+        176,
+        84,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "加粗(Ctrl+B)",
+      "bbox": [
+        993,
+        176,
+        48,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "斜体(Ctrl+I)",
+      "bbox": [
+        1041,
+        176,
+        48,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "删除线(Ctrl+Shift+X)",
+      "bbox": [
+        1089,
+        176,
+        48,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "链接(Ctrl+K)",
+      "bbox": [
+        1137,
+        176,
+        48,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "表",
+      "bbox": [
+        1186,
+        176,
+        84,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "清除格式设置(Ctrl+空格)",
+      "bbox": [
+        1270,
+        176,
+        48,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "最近更新",
+      "automation_id": "FREButton",
+      "bbox": [
+        1913,
+        178,
+        45,
+        45
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "设置",
+      "automation_id": "SettingsButton",
+      "bbox": [
+        1964,
+        176,
+        45,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "行 1， 列 1",
+      "automation_id": "ContentTextBlock",
+      "bbox": [
+        147,
+        1113,
+        94,
+        24
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "0 个字符",
+      "automation_id": "ContentTextBlock",
+      "bbox": [
+        281,
+        1113,
+        69,
+        24
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "纯文本",
+      "automation_id": "ContentTextBlock",
+      "bbox": [
+        584,
+        1101,
+        72,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "缩放",
+      "automation_id": "ContentTextBlock",
+      "bbox": [
+        1465,
+        1113,
+        49,
+        24
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "Windows (CRLF)",
+      "automation_id": "ContentTextBlock",
+      "bbox": [
+        1567,
+        1113,
+        134,
+        24
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "UTF-8",
+      "automation_id": "ContentTextBlock",
+      "bbox": [
+        1819,
+        1113,
+        52,
+        24
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "系统",
+      "bbox": [
+        125,
+        125,
+        33,
+        33
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "添加新标签页",
+      "automation_id": "AddButton",
+      "bbox": [
+        563,
+        137,
+        48,
+        36
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "文件",
+      "automation_id": "File",
+      "bbox": [
+        129,
+        176,
+        72,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "编辑",
+      "automation_id": "Edit",
+      "bbox": [
+        213,
+        176,
+        72,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "查看",
+      "automation_id": "View",
+      "bbox": [
+        297,
+        176,
+        72,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        843,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        927,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        1008,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        1056,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        1104,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        1152,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        1203,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        1284,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        1925,
+        190,
+        21,
+        21
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "tabitem",
+      "name": "无标题. 未修改。",
+      "bbox": [
+        189,
+        128,
+        369,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        578,
+        146,
+        18,
+        18
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "文件",
+      "automation_id": "ContentButton",
+      "bbox": [
+        129,
+        176,
+        72,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "编辑",
+      "automation_id": "ContentButton",
+      "bbox": [
+        213,
+        176,
+        72,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "查看",
+      "automation_id": "ContentButton",
+      "bbox": [
+        297,
+        176,
+        72,
+        48
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "无标题",
+      "bbox": [
+        208,
+        140,
+        55,
+        23
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "关闭标签页",
+      "automation_id": "CloseButton",
+      "bbox": [
+        497,
+        134,
+        48,
+        36
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "文件",
+      "bbox": [
+        144,
+        186,
+        42,
+        28
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "编辑",
+      "bbox": [
+        228,
+        186,
+        42,
+        28
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "查看",
+      "bbox": [
+        312,
+        186,
+        42,
+        28
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    },
+    {
+      "role": "text",
+      "name": "",
+      "bbox": [
+        512,
+        143,
+        18,
+        18
+      ],
+      "state": {
+        "enabled": true,
+        "focused": false
+      }
+    }
+  ]
+}

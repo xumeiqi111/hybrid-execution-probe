@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "target": "demo://built-in",
+    "channel": "msedge",
+    "extractor": "dom-semantic-v0",
+    "elapsed_ms_including_launch": 547.7,
+    "raw_nodes": 8,
+    "visible_interactive_nodes": 7,
+    "json_chars": 1169,
+    "est_tokens_coarse": 389.7,
+    "note": "est_tokens_coarse 为粗略估算，仅用于 A/B 相对比较；AXTree/UIA 与局部视觉留待立项后接入"
+  },
+  "elements": [
+    {
+      "tag": "input",
+      "role": "textbox",
+      "name": "请输入姓名",
+      "type": "text",
+      "id": "name",
+      "visible": true,
+      "enabled": true,
+      "required": true,
+      "bbox": [
+        45,
+        87,
+        177,
+        21
+      ],
+      "path": "input#name"
+    },
+    {
+      "tag": "input",
+      "role": "textbox",
+      "name": "name@example.com",
+      "type": "email",
+      "id": "email",
+      "visible": true,
+      "enabled": true,
+      "required": false,
+      "bbox": [
+        263,
+        87,
+        177,
+        21
+      ],
+      "path": "input#email"
+    },
+    {
+      "tag": "select",
+      "role": "combobox",
+      "name": "意向方向",
+      "type": "",
+      "id": "track",
+      "visible": true,
+      "enabled": true,
+      "required": false,
+      "bbox": [
+        514,
+        88,
+        193,
+        19
+      ],
+      "path": "select#track"
+    },
+    {
+      "tag": "input",
+      "role": "checkbox",
+      "name": "我已阅读并同意提交规则",
+      "type": "checkbox",
+      "id": "agree",
+      "visible": true,
+      "enabled": true,
+      "required": false,
+      "bbox": [
+        715,
+        89,
+        13,
+        13
+      ],
+      "path": "input#agree"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "提交登记",
+      "type": "submit",
+      "id": "submit",
+      "visible": true,
+      "enabled": true,
+      "required": false,
+      "bbox": [
+        917,
+        85,
+        69,
+        23
+      ],
+      "path": "button#submit"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "取消并返回",
+      "type": "button",
+      "id": "cancel",
+      "visible": true,
+      "enabled": true,
+      "required": false,
+      "bbox": [
+        991,
+        85,
+        43,
+        23
+      ],
+      "path": "button#cancel"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "查看帮助文档",
+      "type": "",
+      "id": "",
+      "visible": true,
+      "enabled": true,
+      "required": false,
+      "bbox": [
+        8,
+        108,
+        32,
+        21
+      ],
+      "path": "html/body/a"
+    }
+  ]
+}

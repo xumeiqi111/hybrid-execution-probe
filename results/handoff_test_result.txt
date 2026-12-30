@@ -1,0 +1,16 @@
+test_blocks_execution_during_handoff (test_executor.HybridExecutorTests.test_blocks_execution_during_handoff) ... ok
+test_duplicate_op_id_is_idempotent (test_executor.HybridExecutorTests.test_duplicate_op_id_is_idempotent) ... ok
+test_logs_before_action (test_executor.HybridExecutorTests.test_logs_before_action) ... ok
+test_routes_by_surface (test_executor.HybridExecutorTests.test_routes_by_surface) ... ok
+test_action_log_is_idempotent (test_handoff.TestHandoffController.test_action_log_is_idempotent) ... ok
+test_captcha_triggers_handoff (test_handoff.TestHandoffController.test_captcha_triggers_handoff) ... ok
+test_consecutive_failures_trigger_handoff (test_handoff.TestHandoffController.test_consecutive_failures_trigger_handoff) ... ok
+test_low_confidence_and_unknown_state (test_handoff.TestHandoffController.test_low_confidence_and_unknown_state) ... ok
+test_normal_steps_continue (test_handoff.TestHandoffController.test_normal_steps_continue) ... ok
+test_paused_channel_blocks_new_actions (test_handoff.TestHandoffController.test_paused_channel_blocks_new_actions) ... ok
+test_resume_from_snapshot_without_replay (test_handoff.TestHandoffController.test_resume_from_snapshot_without_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK

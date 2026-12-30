@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "target": "demo://built-in",
+    "channel": "msedge",
+    "extractor": "ax-tree-cdp-v0",
+    "elapsed_ms_including_launch": 557.3,
+    "raw_ax_nodes": 38,
+    "compact_semantic_nodes": 11,
+    "json_chars": 1022,
+    "est_tokens_coarse": 340.7,
+    "note": "est_tokens_coarse 为粗略估算，仅用于 A/B 相对比较；CDP layout 缺失时 bbox 为 null"
+  },
+  "elements": [
+    {
+      "role": "RootWebArea",
+      "name": "5.2 观察层测试页",
+      "state": {
+        "focusable": true
+      },
+      "backend_dom_node_id": 6
+    },
+    {
+      "role": "heading",
+      "name": "报名信息登记",
+      "backend_dom_node_id": 15
+    },
+    {
+      "role": "link",
+      "name": "查看帮助文档",
+      "state": {
+        "focusable": true
+      },
+      "backend_dom_node_id": 32
+    },
+    {
+      "role": "textbox",
+      "name": "姓名",
+      "state": {
+        "required": true,
+        "focusable": true
+      },
+      "backend_dom_node_id": 3
+    },
+    {
+      "role": "textbox",
+      "name": "邮箱",
+      "state": {
+        "required": false,
+        "focusable": true
+      },
+      "backend_dom_node_id": 4
+    },
+    {
+      "role": "combobox",
+      "name": "意向方向",
+      "value": "5.2 桌面与浏览器混合执行",
+      "state": {
+        "focusable": true
+      },
+      "backend_dom_node_id": 1
+    },
+    {
+      "role": "checkbox",
+      "name": "我已阅读并同意提交规则",
+      "state": {
+        "checked": "false",
+        "focusable": true
+      },
+      "backend_dom_node_id": 5
+    },
+    {
+      "role": "button",
+      "name": "提交登记",
+      "state": {
+        "focusable": true
+      },
+      "backend_dom_node_id": 10
+    },
+    {
+      "role": "button",
+      "name": "取消并返回",
+      "state": {
+        "focusable": true
+      },
+      "backend_dom_node_id": 11
+    },
+    {
+      "role": "option",
+      "name": "5.2 桌面与浏览器混合执行",
+      "state": {
+        "focusable": true
+      },
+      "backend_dom_node_id": 26
+    },
+    {
+      "role": "option",
+      "name": "5.1 事件驱动 Personal Agent",
+      "state": {
+        "focusable": true
+      },
+      "backend_dom_node_id": 27
+    }
+  ]
+}
